@@ -1,0 +1,78 @@
+27-Sep-2025 01:38:32.348 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.11
+27-Sep-2025 01:38:32.366 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 1 2025 10:24:44 UTC
+27-Sep-2025 01:38:32.367 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.11.0
+27-Sep-2025 01:38:32.368 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+27-Sep-2025 01:38:32.369 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+27-Sep-2025 01:38:32.370 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+27-Sep-2025 01:38:32.370 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-21
+27-Sep-2025 01:38:32.371 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.1+12-LTS-29
+27-Sep-2025 01:38:32.372 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+27-Sep-2025 01:38:32.373 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\servlets\PracticeServletCycle
+27-Sep-2025 01:38:32.374 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         D:\servlets\apache-tomcat-11.0.11-windows-x64\apache-tomcat-11.0.11
+27-Sep-2025 01:38:32.423 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Sep-2025 01:38:32.424 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Sep-2025 01:38:32.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Sep-2025 01:38:32.426 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Sep-2025 01:38:32.427 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Sep-2025 01:38:32.428 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=D:\servlets\apache-tomcat-11.0.11-windows-x64\apache-tomcat-11.0.11
+27-Sep-2025 01:38:32.428 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\servlets\PracticeServletCycle
+27-Sep-2025 01:38:32.429 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\servlets\PracticeServletCycle\temp
+27-Sep-2025 01:38:32.429 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\servlets\PracticeServletCycle\conf\logging.properties
+27-Sep-2025 01:38:32.430 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Sep-2025 01:38:32.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files (x86)\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=6880
+27-Sep-2025 01:38:32.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+27-Sep-2025 01:38:32.432 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+27-Sep-2025 01:38:32.433 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+27-Sep-2025 01:38:32.498 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.9] using APR version [1.7.6].
+27-Sep-2025 01:38:32.677 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.0 8 Apr 2025]
+27-Sep-2025 01:38:34.222 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8081"]
+27-Sep-2025 01:38:34.309 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [3010] milliseconds
+27-Sep-2025 01:38:34.550 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Sep-2025 01:38:34.552 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.11]
+27-Sep-2025 01:38:34.612 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\servlets\PracticeServletCycle\conf\Catalina\localhost\PracticeServletCycle.xml]
+27-Sep-2025 01:38:36.326 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\servlets\PracticeServletCycle\conf\Catalina\localhost\PracticeServletCycle.xml] has finished in [1,711] ms
+27-Sep-2025 01:38:36.341 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8081"]
+27-Sep-2025 01:38:36.473 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2157] milliseconds
+27-Sep-2025 01:40:06.049 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8081"]
+27-Sep-2025 01:40:06.080 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+27-Sep-2025 01:40:06.120 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8081"]
+27-Sep-2025 01:40:06.148 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8081"]
+27-Sep-2025 01:40:20.040 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.11
+27-Sep-2025 01:40:20.060 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 1 2025 10:24:44 UTC
+27-Sep-2025 01:40:20.061 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.11.0
+27-Sep-2025 01:40:20.062 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+27-Sep-2025 01:40:20.062 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+27-Sep-2025 01:40:20.063 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+27-Sep-2025 01:40:20.063 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-21
+27-Sep-2025 01:40:20.063 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.1+12-LTS-29
+27-Sep-2025 01:40:20.064 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+27-Sep-2025 01:40:20.065 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\servlets\PracticeServletCycle
+27-Sep-2025 01:40:20.065 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         D:\servlets\apache-tomcat-11.0.11-windows-x64\apache-tomcat-11.0.11
+27-Sep-2025 01:40:20.115 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Sep-2025 01:40:20.116 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Sep-2025 01:40:20.117 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Sep-2025 01:40:20.117 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Sep-2025 01:40:20.118 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Sep-2025 01:40:20.118 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=D:\servlets\apache-tomcat-11.0.11-windows-x64\apache-tomcat-11.0.11
+27-Sep-2025 01:40:20.119 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\servlets\PracticeServletCycle
+27-Sep-2025 01:40:20.119 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\servlets\PracticeServletCycle\temp
+27-Sep-2025 01:40:20.120 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\servlets\PracticeServletCycle\conf\logging.properties
+27-Sep-2025 01:40:20.120 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Sep-2025 01:40:20.121 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files (x86)\IntelliJ IDEA Community Edition 2025.2.2\lib\idea_rt.jar=10202
+27-Sep-2025 01:40:20.122 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+27-Sep-2025 01:40:20.122 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+27-Sep-2025 01:40:20.123 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+27-Sep-2025 01:40:20.133 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.9] using APR version [1.7.6].
+27-Sep-2025 01:40:20.160 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.0 8 Apr 2025]
+27-Sep-2025 01:40:21.678 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8081"]
+27-Sep-2025 01:40:21.768 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [2582] milliseconds
+27-Sep-2025 01:40:21.993 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Sep-2025 01:40:21.994 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.11]
+27-Sep-2025 01:40:22.039 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\servlets\PracticeServletCycle\conf\Catalina\localhost\PracticeServletCycle.xml]
+27-Sep-2025 01:40:23.752 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\servlets\PracticeServletCycle\conf\Catalina\localhost\PracticeServletCycle.xml] has finished in [1,711] ms
+27-Sep-2025 01:40:23.775 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8081"]
+27-Sep-2025 01:40:23.897 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2122] milliseconds
+27-Sep-2025 01:40:57.857 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8081"]
+27-Sep-2025 01:40:57.896 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+27-Sep-2025 01:40:57.946 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8081"]
+27-Sep-2025 01:40:57.963 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8081"]
